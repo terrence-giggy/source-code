@@ -16,32 +16,37 @@ All five domains are Wave 1, active, independent. No cascade dependencies.
 
 | Domain | Status | Lenses | Documents | Reviews | Synthesis |
 |---|---|---|---|---|---|
-| Tradecraft | ⬜ not started | 0 / 4 | 0 | 0 | — |
-| The Practitioner's Craft | ⬜ not started | 0 / 4 | 0 | 0 | — |
-| The Recorder's Posture | ⬜ not started | 0 / 4 | 0 | 0 | — |
-| The Knowledge Front | ⬜ not started | 0 / 5 | 0 | 0 | — |
-| The Apprenticeship | ⬜ not started | 0 / 4 | 0 | 0 | — |
+| Tradecraft | ✅ Phase 1 complete | 4 / 4 | 4 | 0 | — |
+| The Practitioner's Craft | ✅ Phase 1 complete | 4 / 4 | 4 | 0 | — |
+| The Recorder's Posture | ✅ Phase 1 complete | 4 / 4 | 4 | 0 | — |
+| The Knowledge Front | ✅ Phase 1 complete | 5 / 5 | 5 | 0 | — |
+| The Apprenticeship | ✅ Phase 1 complete | 4 / 4 | 4 | 0 | — |
 
 ---
 
 ## Domain: Tradecraft
 
 ### Lens: Elicitation
-**Phase 1 Research:** ⬜ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+**Phase 1 Research:** ✅ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+- 2026-05-22: `2026-05-22-discipline-of-elicitation.md` — The discipline of elicitation: institutional sources, named techniques, evidence base, ethics, and the interrogation boundary
 
 ### Lens: HUMINT & Source Handling
-**Phase 1 Research:** ⬜ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+**Phase 1 Research:** ✅ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+- 2026-05-22: `2026-05-22-source-handling-lifecycle.md` — The HUMINT source-handling lifecycle (FM 2-22.3), the MICE framework, Burkett's RASCLS revision, rapport/motivation empirical literature, published failure cases (Ames, Hanssen, Montes), and the asset-handler/consultant-client mapping (covers all 5 guiding questions)
 
 ### Lens: OSINT & Pre-Engagement Dossier
-**Phase 1 Research:** ⬜ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+**Phase 1 Research:** ✅ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+- 2026-05-22: `2026-05-22-osint-and-pre-engagement-dossier.md` — The OSINT discipline (DCID 2/12, OSC/OSE, IC OSINT Strategy 2024-2026, Bellingcat methodology), the professional pre-engagement dossier (Kroll, FATF Rec. 10), 2026 toolchain pricing, the GLBA/SCIP/FATF legal-and-ethical line, and the LinkedIn-fiction problem (covers all 5 guiding questions)
 
 ### Lens: Structured Analytic Techniques
-**Phase 1 Research:** ⬜ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+**Phase 1 Research:** ✅ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+- 2026-05-22: `2026-05-22-heuer-ach-and-the-sat-family.md` — Heuer's *Psychology of Intelligence Analysis* (1999) and the ACH method; the 2017–2024 experimental critique (Chang/Berdini/Mandel/Tetlock 2018, Mandel-Karvetski-Dhami 2018, Mandel-Tetlock 2018 in *Frontiers in Psychology*, Karvetski-Mandel 2020, Whitesmith 2020, Wilcox-Mandel 2024 systematic critical review); the broader SAT family (Key Assumptions Check, Devil's Advocacy, Quality of Information Check, What If?, Red Team, Indicators); the IARPA Good Judgment Project / Tetlock superforecasting line as the empirical-effective alternative; and the mapping to Sextant Discovery's three-state ambiguity model (covers all 5 guiding questions)
 
 ### Domain-Level
 | Phase | Status | Notes |
 |---|---|---|
-| Phase 2: Consistency check | ⬜ | — |
+| Phase 1: Research | ✅ | All four lenses complete (Elicitation, HUMINT & Source Handling, OSINT & Pre-Engagement Dossier, Structured Analytic Techniques); 4 documents covering 20 guiding questions. Tradecraft is the first domain to reach Phase 1 completion. |
+| Phase 2: Consistency check | ⬜ | Ready to run |
 | Phase 4: Domain synthesis | ⬜ | — |
 
 ---
@@ -49,21 +54,34 @@ All five domains are Wave 1, active, independent. No cascade dependencies.
 ## Domain: The Practitioner's Craft
 
 ### Lens: The Business Analyst
-**Phase 1 Research:** ⬜ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+**Phase 1 Research:** ✅ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+
+Documents:
+- `practitioners-craft/business-analyst/2026-05-22-babok-and-requirements-engineering.md` — BABOK elicitation taxonomy and the requirements-engineering tradition (covers all 5 guiding questions)
 
 ### Lens: The Investigative Journalist
-**Phase 1 Research:** ⬜ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+**Phase 1 Research:** ✅ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+
+Documents:
+- `practitioners-craft/investigative-journalist/2026-05-22-the-interview-as-profession.md` — The interview as profession: preparation, on-the-record protocol, named techniques for piercing prepared answers (Caro silence/SU, Sawatsky playback / neutral-lean-open, document-trigger), the Caro/Wallace/Morris/Keefe traditions for hostile sources, the funnel question-ladder with Loftus-Palmer 1974 and Bradburn-Sudman-Wansink empirical anchors, and Janet Malcolm's *Journalist and the Murderer* (1990) as the moral counter-text (covers all 5 guiding questions)
 
 ### Lens: The Ethnographer & User Researcher
-**Phase 1 Research:** ⬜ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+**Phase 1 Research:** ✅ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+
+Documents:
+- `practitioners-craft/ethnographer-user-researcher/2026-05-22-tacit-knowledge-elicitation.md` — Contextual inquiry, laddering, JTBD, and the tacit-knowledge elicitation traditions (covers all 5 guiding questions)
 
 ### Lens: The Clinician's Interview
-**Phase 1 Research:** ⬜ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+**Phase 1 Research:** ✅ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+
+Documents:
+- `practitioners-craft/clinicians-interview/2026-05-22-therapeutic-stance-and-motivational-interviewing.md` — Motivational interviewing (Miller 1983 *Behavioural Psychotherapy*; Miller & Rollnick 4th ed. 2023; MINT primary site), the four processes/tasks, OARS skills, PACE spirit; Carl Rogers (1957) six necessary and sufficient conditions; Truax & Carkhuff 1967 empirical operationalization; empathy meta-analyses (Elliott et al. 2011/2018, *r* ≈ .28–.31 across 80+ studies, 6,138 clients); positive regard meta-analysis (Farber, Suzuki & Lynch 2018, *g* ≈ .28–.36 across 64 studies); alliance meta-analysis (Flückiger, Del Re, Wampold & Horvath 2018, *r* ≈ .278 across 295 studies, 30,000+ patients); MI outcome meta-analyses (Hettema/Steele/Miller 2005 *Annual Review*; Lundahl & Burke 2009; Lundahl et al. 2010; Lundahl et al. 2013 medical-care); Magill et al. 2018 *JCCP* process meta-analysis (technical hypothesis supported, relational hypothesis non-significant); MITI 4 fidelity coding (Moyers et al. 2016); Project MATCH 1997/1998 (dodo-bird-at-scale plus client-anger × MET matching effect); Ryan & Deci 2000 self-determination theory; develop-discrepancy / change-talk vs. sustain-talk mechanism. Counter-evidence: Wampold contextual-model 70/10 common-factors challenge; Cochrane 2019 smoking-cessation review (37 trials, GRADE low certainty across all comparisons); chronic-disease self-management mixed evidence; OSC 2015 replication-crisis caveat. Cross-domain link with Nunan et al. 2022 HUMINT *attention*-explains-69%-of-yield finding (attention/cognitive engagement, not warmth, is the load-bearing component across both literatures). Covers all 5 guiding questions.
 
 ### Domain-Level
 | Phase | Status | Notes |
 |---|---|---|
-| Phase 2: Consistency check | ⬜ | — |
+| Phase 1: Research | ✅ | All four lenses complete (Business Analyst, Investigative Journalist, Ethnographer & User Researcher, Clinician's Interview); 4 documents covering 20 guiding questions. Practitioner's Craft is the second domain to reach Phase 1 completion (after Tradecraft). |
+| Phase 2: Consistency check | ⬜ | Ready to run |
 | Phase 4: Domain synthesis | ⬜ | — |
 
 ---
@@ -71,21 +89,34 @@ All five domains are Wave 1, active, independent. No cascade dependencies.
 ## Domain: The Recorder's Posture
 
 ### Lens: Recording Law
-**Phase 1 Research:** ⬜ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+**Phase 1 Research:** ✅ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+
+Documents:
+- `recorders-posture/recording-law/2026-05-22-consent-law-and-litigation-posture.md` — US consent-state map, GDPR recording obligations, fiduciary duties, and litigation posture for consulting recordings in 2026 (covers all 5 guiding questions)
 
 ### Lens: Transcription & Tooling
-**Phase 1 Research:** ⬜ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+**Phase 1 Research:** ✅ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+
+Documents:
+- `recorders-posture/transcription-tooling/2026-05-22-transcription-state-of-the-art.md` — 2026 state of the art in live and post-hoc transcription: capability, latency, accuracy, data-handling, and the audio-to-typed-artifact pipeline (covers all 5 guiding questions)
 
 ### Lens: The Notebook Tradition
-**Phase 1 Research:** ⬜ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+**Phase 1 Research:** ✅ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+
+Documents:
+- `recorders-posture/notebook-tradition/2026-05-22-contemporaneous-notes-as-craft.md` — Contemporaneous notes as professional craft: practice across journalism (Caro, Keefe, Sawatsky, Clark/Poynter, The Open Notebook), law (Hickman, FRE 803(5)/803(6)/612/901, Zubulake), medicine (Weed 1968 NEJM, SOAP, CMS 2026 E/M), audit (AICPA AU-C 230, PCAOB AS 1215), and police (PACE); evidentiary weight and chain-of-custody disciplines; distillation-as-listening (Cornell Notes/Pauk 1962, generation effect Slamecka-Graf 1978); and where the notebook still wins in 2026. Counter-evidence: Mueller-Oppenheimer 2014 depth-of-encoding claim failed two preregistered direct replications (Morehead-Dunlosky-Rawson 2019; Urry et al. 2021); SOAP note-bloat critique (Foltz et al. 2024); notes are not automatically privileged. Covers all 5 guiding questions.
 
 ### Lens: The Two-Phase Bridge
-**Phase 1 Research:** ⬜ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+**Phase 1 Research:** ✅ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+
+Documents:
+- `recorders-posture/two-phase-bridge/2026-05-22-two-phase-extraction-and-intake.md` — Reason freely, then structure: PARSE (arXiv:2510.08623, EMNLP 2025 Industry Track — 64.7-point SWDE gain over constrained-decoding baseline; ~25%→~92–93% across three Claude models) as the primary anchor; MetaGPT (ICLR 2024 oral, arXiv:2308.00352 — 3.75 vs. 2.25 executability on SoftwareDev) as the typed-artifact-handoff anchor; Tam et al. "Let Me Speak Freely?" (EMNLP 2024 Industry Track, arXiv:2408.02442) as independent confirmation of the within-LLM-call mechanism; Sextant Discovery's Stage 5 six-sub-node post-session graph (`corpus_assembler → extraction_structure → extraction_consolidation → nfr_specialist → ambiguity_scan → human_review_gate`) mapped from PROGRAM.md; human-craft precedents (Lamott down-draft/up-draft/dental-draft, Zinsser drafting-vs-rewriting, Clark/Poynter post-interview type-up, SOAP post-visit charting, APA 24–48hr progress note); Counter-evidence: Schmidt & Hunter 1998 structured-interview validity ρ=.51 vs .38 unstructured, Sackett et al. 2022 updated ρ=.42, Sweller cognitive-load capacity-not-ordering argument, end-to-end vs. pipeline brittleness in 2024–2026 LLM literature, PARSE's own limitations (static-schema assumption, ARCHITECT compute cost). Synthesizes a five-step deliberate two-phase intake protocol for human consulting work (free conversation → capture → distillation → structuring → validation). Covers all 5 guiding questions.
 
 ### Domain-Level
 | Phase | Status | Notes |
 |---|---|---|
-| Phase 2: Consistency check | ⬜ | — |
+| Phase 1: Research | ✅ | All four lenses complete (Recording Law, Transcription & Tooling, The Notebook Tradition, The Two-Phase Bridge); 4 documents covering 20 guiding questions. Recorder's Posture Phase 1 complete. |
+| Phase 2: Consistency check | ⬜ | Ready to run |
 | Phase 4: Domain synthesis | ⬜ | — |
 
 ---
@@ -93,24 +124,30 @@ All five domains are Wave 1, active, independent. No cascade dependencies.
 ## Domain: The Knowledge Front
 
 ### Lens: The LLM Wiki Thesis
-**Phase 1 Research:** ⬜ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+**Phase 1 Research:** ✅ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+- 2026-05-22: `2026-05-22-karpathy-llm-wiki-thesis.md` — Karpathy's LLM Wiki thesis: framing, novelty, and the personal-corpus mapping (covers all 5 guiding questions)
 
 ### Lens: Corpus Curation
-**Phase 1 Research:** ⬜ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+**Phase 1 Research:** ✅ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+- 2026-05-22: `2026-05-22-corpus-curation-discipline.md` — Personal corpus curation as discipline: what goes in, provenance metadata, recency, decay, and exclusion criteria (covers all 5 guiding questions)
 
 ### Lens: Real-Time Retrieval
-**Phase 1 Research:** ⬜ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+**Phase 1 Research:** ✅ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+- 2026-05-22: `2026-05-22-latency-and-hybrid-retrieval.md` — Latency budgets and 2026 hybrid-retrieval architectures for conversation-speed augmentation (covers all 5 guiding questions)
 
 ### Lens: The Conversation Surface
-**Phase 1 Research:** ⬜ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+**Phase 1 Research:** ✅ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+- 2026-05-22: `2026-05-22-meeting-copilots-and-conversation-surfaces.md` — The conversation surface in 2026: meeting copilots (Granola, Otter, Fireflies, Read.ai, Microsoft 365 Copilot, Cluely), sales-engineering tooling (Outreach Kaia, Clari Copilot, Gong, Chorus), the affordance-shapes-use dynamic (Norman 1988; Clark & Brennan 1991 grounding constraints), text-side toolchain (Claude Code, Cursor, ChatGPT/Codex Chronicle), and the spoken-vs-written surface distinction. Counter-evidence: Buçinca, Malaya & Gajos 2021 (cognitive forcing functions / user-satisfaction paradox); Vaccaro, Almaatouq & Malone 2024 *Nature Human Behaviour* meta-analysis (106 studies, 370 effect sizes, human-AI combinations worse than best-alone in decision-making tasks); CHI 2024 design-fixation literature; Schlund & Zitek 2024 *Communications Psychology* (algorithmic vs human surveillance, ~1,200 participants, 30%-vs-7% complaint differential); Beaumont's Microsoft Recall analysis and OpenAI Chronicle privacy critique; PNAS 2025 filter-bubble empirical replication. Covers all 5 guiding questions.
 
 ### Lens: The Look-Up Stigma
-**Phase 1 Research:** ⬜ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+**Phase 1 Research:** ✅ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+- 2026-05-22: `2026-05-22-the-look-up-stigma.md` — The look-up stigma: visible retrieval, invisible retrieval, and the credibility cost of "let me check" in 2026. Peer-reviewed source-credibility anchors: Petty & Cacioppo 1986 ELM, Pornpitakpan 2004 *J. Applied Social Psychology* five-decade review, Tormala & Petty 2004 *J. Consumer Psychology* metacognitive resistance, Hyland 1996 *Applied Linguistics* hedging-as-professional-persona. Peer-reviewed medical-communication anchor: Bhise et al. 2018 *Int. J. Quality Health Care* (n=71, explicit vs. implicit uncertainty in pediatric vignettes; explicit uncertainty → lower perceived competence, trust, adherence). Peer-reviewed AI-disclosure-in-services anchors: Hennighausen et al. 2025 *Int. J. Consumer Studies* (n=294, AI-mediated communication → lower customer trust), Bao et al. 2025 *Int. J. Information Management* (six experiments across legal/healthcare/consulting; AI-assistance disclosure → lower perceived competence, conditional on perceived AI capability). Peer-reviewed patient-attitudes anchor: Leiserowitz et al. 2025 *JMIR Medical Informatics* (UC Davis Health, n=1,893, ambient AI scribe acceptance 48% favorable, consent identified as critical). Professional-ethics codes: ABA Formal Opinion 512 (July 29, 2024) on lawyer GenAI use; NYC Bar Formal Opinion 2025-6 (December 22, 2025) on AI recording disclosure as Rule 8.4(c) deceptive-conduct violation; AMA augmented-intelligence framework; California AB 3030 (January 1, 2025); Sharp HealthCare / Sutter Health / MemorialCare November 2025 ambient-AI-scribe class actions; IMC USA Code of Ethics (no explicit AI provision). Cluely case: Roy Lee Columbia suspension March 2025; $5.3M seed (Abstract / Susa, April 2025) + $15M Series A (a16z, June 20, 2025); launch video 13M+ views; March 2026 revenue-fabrication admission; November 2025 pivot to meeting assistant. Trajectory data: Pew October 2024 / September 2025 (21% workers use AI, up from 16%, n=5,010); Slingshot 2025 Digital Work Trends (n=500, 48% of Gen Z hide AI use, 47% fear of judgment); Deloitte 2025 Gen Z & Millennial Survey (n=14,751 + 8,731); Edelman 2025 Trust Barometer (US 32% trust AI). Counter-evidence: "all professional preparation is invisible" senior-partner case engaged (line drawn at pre-engagement preparation vs. real-time AI in-room); stigma-is-increasing-in-senior-advisor-contexts counter; Cluely as values fight not settled empirical question; Slingshot industry-research methodology caveat; credibility-research-transfer plausibility; ethics-codes vs. perception-evidence distinction. Covers all 5 guiding questions.
 
 ### Domain-Level
 | Phase | Status | Notes |
 |---|---|---|
-| Phase 2: Consistency check | ⬜ | — |
+| Phase 1: Research | ✅ | All five lenses complete (The LLM Wiki Thesis, Corpus Curation, Real-Time Retrieval, The Conversation Surface, The Look-Up Stigma); 5 documents covering 25 guiding questions. Knowledge Front is the fifth and final domain to reach Phase 1 completion (after Tradecraft, Practitioner's Craft, Recorder's Posture, Apprenticeship). |
+| Phase 2: Consistency check | ⬜ | Ready to run |
 | Phase 4: Domain synthesis | ⬜ | — |
 
 ---
@@ -118,21 +155,26 @@ All five domains are Wave 1, active, independent. No cascade dependencies.
 ## Domain: The Apprenticeship
 
 ### Lens: Learned Extraversion
-**Phase 1 Research:** ⬜ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+**Phase 1 Research:** ✅ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+- 2026-05-22: `2026-05-22-trainable-interpersonal-skill.md` — Is interpersonal skill trainable? Cain's *Quiet*, Snyder self-monitoring (Day 2002; Lei 2025 subordinate-rating null), Fleeson density-distributions, Roberts & DelVecchio rank-order stability, Little free-traits autonomic cost, Grant 2013 ambivert curve, Grant Gino Hofmann 2011 leadership reversal, Hülsheger & Schewe emotional-labor burnout, Margolis & Lyubomirsky week-long manipulation, Zelenski cognitive depletion null (covers all 5 guiding questions)
 
 ### Lens: Energy Management
-**Phase 1 Research:** ⬜ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+**Phase 1 Research:** ✅ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+- 2026-05-22: `2026-05-22-scheduling-recovery-and-presence.md` — Scheduling, recovery, and sustained presence: the operational discipline of energy management for interpersonal-heavy weeks. Sonnentag & Fritz 2007 REQ; Sonnentag 2018 recovery paradox; Bennett Bakker & Field 2018 and Steed et al. 2021 meta-analyses; Albulescu et al. 2022 microbreak meta-analysis; Maslach & Leiter 2016 burnout; Demerouti et al. 2001 JD-R; WHO 2019 ICD-11; Hagger 2016 and Carter 2015 ego-depletion replication crisis as counter-evidence; Aron & Aron 1997 SPS; Bailenson 2021 nonverbal overload with 2024 attenuation; Bloom Han & Liang 2024 *Nature* hybrid RCT; Schwartz HBR as flagged opinion. Covers all 5 guiding questions.
 
 ### Lens: Performance Ethics
-**Phase 1 Research:** ⬜ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+**Phase 1 Research:** ✅ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+- 2026-05-22: `2026-05-22-manufactured-warmth-and-performance-ethics.md` — Manufactured warmth as discipline: the actor's craft, performance ethics, and the integrity-vs-inauthenticity argument. Stanislavski's "magic if" and given circumstances (*An Actor Prepares*, 1936); Strasberg's affective memory (*A Dream of Passion*, 1987); Stella Adler's imagination-on-given-circumstances objection; Meisner's "living truthfully under imaginary circumstances" and the repetition exercise (Meisner & Longwell, 1987); Carnicke's *Stanislavsky in Focus* corrective scholarship on Anglophone distortion; Schechner's twice-behaved/restored behavior. Rogers 1957 congruence + Nienhuis 2018 alliance/empathy/genuineness meta-analysis (r=.50, .59) + Norcross & Lambert 2018 APA Task Force; FBI Elicitation public counterintelligence brochure; Bellaby 2012 just-intelligence framework treating rapport as a harm subject to proportionality. Goffman 1959 cynical-vs-sincere distinction (pp. 17–18), front/back region (pp. 111–112), the "no self behind" critique. Integrity case anchored in Hochschild's own deep-acting / Stanislavski-derived framing (ch. 2 *Managed Heart*); Üngüren et al. 2025 N=1,252 PLS-SEM replication (surface acting → burnout β=0.592 f²=0.549; deep acting → burnout β=–0.087); Diefendorff 2005 naturally-felt-emotion as third category; Little free-traits / core-project authenticity. Inauthenticity case anchored in Sartre's bad faith / café waiter (*Being and Nothingness*, 1943); Hochschild's estrangement-from-feeling and the commercialisation argument; Hülsheger & Schewe 2011 meta-analytic surface-acting → impaired well-being at ρ=.39–.48; Williams's *Moral Luck* (1981) integrity-and-ground-projects critique. Four-strand practitioner response (deep acting, free-traits, restorative niche, Bellaby proportionality). Counter-evidence section engages: the Goffman/Schechner "no self behind" cutting both ways, Hochschild's original argument being sharper than the contemporary OB literature acknowledges, Üngüren deep-acting effect being weak not protective, Bellaby treating rapport as a harm, service-worker-to-knowledge-worker generalisation gap, Adler's mental-health objection to affective memory. Covers all 5 guiding questions.
 
 ### Lens: The Sales Training Traditions
-**Phase 1 Research:** ⬜ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+**Phase 1 Research:** ✅ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+- 2026-05-22: `2026-05-22-sales-methodologies-and-the-senior-practitioner.md` — Sandler, Challenger, SPIN, MEDDIC — what each teaches, what the evidence shows, and what survives consultative work at the senior level. Sandler (David Sandler 1966; Mattson *The Sandler Rules* 2009, Transactional-Analysis-based; UFC + pain funnel as operational core). SPIN (Rackham 1988 McGraw-Hill; Huthwaite 35,000-call integrated coaching methodology; Rackham's own published candour about coaching-vs-questioning attribution; vendor-published 17% improvement). Challenger (Dixon & Adamson 2011 Portfolio; Adamson Dixon Toman 2012 *HBR* "End of Solution Sales" + 2013 *HBR* "Dismantling the Sales Machine"; CEB 6,000 reps / 90 companies / 44 attributes; 40% high-performer-Challenger claim; Teach-Tailor-Take-Control). MEDDIC (Dunkel + Napoli under McMahon at PTC 1996; six elements; MEDDICC and MEDDPICC expansions; Force Management current vendor). Peer-reviewed counter-evidence: Rapp Bachrach Panagopoulos Ogilvie 2014 *JPSSM* 34(4) 245–259 Challenger critique (Marvin Jolson Award; "knowledge broker role requires almost unattainable level of domain expertise"); Spiro & Weitz 1990 *JMR* adaptive-selling ADAPTS scale (.85 reliability); Franke & Park 2006 *JMR* meta-analysis 155 samples / 31,000+ salespeople (adaptive selling predicts objective performance, customer orientation only self-rated); Verbeke Dietz & Verwaal 2011 *JAMS* meta-analysis 1982–2008 (selling-related knowledge β=.28, adaptiveness β=.27, role ambiguity β=−.25, cognitive aptitude β=.23, work engagement β=.23 — methodology brand absent from top predictors); Moncrief & Marshall 2005 *Industrial Marketing Management* seven-steps evolution; Bolander Bonney & Satornino 2014 *JME* on sales education efficacy. Synthesis: MEDDIC checklist + Sandler UFC + SPIN Implication/Need-Payoff survive at senior consultative level; Challenger's "Teach" element does not transfer to consulting where the client owns the domain. Maps to Sextant Discovery Stages 2 (JTBD ↔ MEDDIC E/C), 3 (story mapping ↔ SPIN S/P), 4 (Example Mapping ↔ SPIN Implication), 6 (plan formation ↔ MEDDIC Decision Criteria/Process); Stage 5 has no sales-methodology analog (the post-conversation knowledge-work gap). Honest reading: adaptive selling is the construct that matters, no methodology owns it, methodologies are scaffolds for the underlying behaviour. Covers all 5 guiding questions.
 
 ### Domain-Level
 | Phase | Status | Notes |
 |---|---|---|
-| Phase 2: Consistency check | ⬜ | — |
+| Phase 1: Research | ✅ | All four lenses complete (Learned Extraversion, Energy Management, Performance Ethics, Sales Training Traditions); 4 documents covering 20 guiding questions. The Apprenticeship is the fourth domain to reach Phase 1 completion (after Tradecraft, Practitioner's Craft, Recorder's Posture). |
+| Phase 2: Consistency check | ⬜ | Ready to run |
 | Phase 4: Domain synthesis | ⬜ | — |
 
 ---
