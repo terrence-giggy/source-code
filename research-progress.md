@@ -18,7 +18,7 @@ All five domains are Wave 1, active, independent. No cascade dependencies.
 |---|---|---|---|---|---|
 | Tradecraft | ✅ Phase 1 complete | 4 / 4 | 4 | 0 | — |
 | The Practitioner's Craft | ✅ Phase 1 complete | 4 / 4 | 4 | 0 | — |
-| The Recorder's Posture | 🔄 Phase 1 partial (A-Capture lenses scaffolded) | 4 / 8 | 4 | 0 | v1 (4-lens) done; v2 pending |
+| The Recorder's Posture | ✅ Phases 1–4 (8 lenses; domain synthesis v2) | 8 / 8 | 8 | 8 | v2 (8-lens) consistency + synthesis done 2026-06-02 |
 | The Knowledge Front | ✅ Phase 1 complete | 5 / 5 | 5 | 0 | — |
 | The Apprenticeship | ✅ Phase 1 complete | 4 / 4 | 4 | 0 | — |
 
@@ -131,9 +131,9 @@ Documents:
 ### Domain-Level
 | Phase | Status | Notes |
 |---|---|---|
-| Phase 1: Research | 🔄 | Original 4 lenses complete (synthesis v1 shipped 2026-05-23). All four A — Capture lenses now complete through lens synthesis (What Is a Recording, Biometric Capture, Cross-Border & the AI Act, The Capture Stack 2026; scaffolded 2026-06-01, research + reviews + lens synthesis done 2026-06-02). Domain synthesis re-rolls to v2 now that the new lenses are complete. |
-| Phase 2: Consistency check | ⬜ | Ready to run |
-| Phase 4: Domain synthesis | ⬜ | — |
+| Phase 1: Research | ✅ | All 8 lenses complete through lens synthesis. Original 4 (synthesis v1 2026-05-23) + four A — Capture lenses (What Is a Recording, Biometric Capture, Cross-Border & the AI Act, The Capture Stack 2026; research + reviews + lens synthesis done 2026-06-02). |
+| Phase 2: Consistency check | ✅ | v2 (8-lens) consistency check done 2026-06-02. One genuine cross-document contradiction (Deepgram Nova-3 ~18.3% AA-WER v1 vs. 5.2% AA-WER v2) resolved by supersession; Revision Note added to transcription-tooling synthesis. All four flagged threads (ephemerality thesis, diarization-vs-identification line, Otter docket 5:25-cv-06911, US/non-US consent posture) confirmed consistent. v1 intra-domain items (Hickman tag, Whisper-harm framing) carried forward unchanged. |
+| Phase 4: Domain synthesis | ✅ | Domain synthesis re-rolled to **v2** (2026-06-02), rolling up all 8 lenses. Spine = the ephemerality thesis / two-bucket architecture (acquisition/consent survives; retention falls); v1's four-element capture ladder nested inside it. A — Capture re-roll closed all four v1 Critical gaps (BIPA biometric layer; non-GDPR international regimes; EU AI Act milestone; missing tooling/study items) and corrected the propagating Nova-3 figure. **Cross-domain synthesis DEFERRED** per the A — Capture run-sheet (re-roll only if conclusions move). |
 
 ---
 

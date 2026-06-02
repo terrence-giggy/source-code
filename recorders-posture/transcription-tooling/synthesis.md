@@ -222,3 +222,13 @@ These are addressed to the project's audience: senior developers moving into con
 **4. The EU AI Act analysis is entirely absent from the research document.** The synthesis carries the gap forward explicitly: the August 2, 2026 enforcement date for high-risk AI system obligations under Articles 9–17 and 26 is a live regulatory instrument that may directly affect how enterprise clients can deploy the tooling this lens covers. No analysis of that framework was conducted in this research pass. The synthesis flags it; it cannot resolve it.
 
 **5. The hallucination-mitigation landscape may have materially changed.** CrisperWhisper, Calm-Whisper, and Listen-Like-a-Teacher are documented in the research. Gladia Solaria-1 is not. The "defense is audit discipline, not a better model" thesis is calibrated to the documented literature; it may require revision as commercial hallucination-suppression products mature and receive independent evaluation.
+
+---
+
+## Revision Notes
+
+**2026-06-02 — Domain consistency check v2 (recorders-posture, 8 lenses): Deepgram Nova-3 third-party WER figure superseded.**
+
+This synthesis reports "Deepgram Nova-3 ... 5.26% vendor-published batch WER vs. approximately 18.3% on third-party Artificial Analysis measurement — a 3.5× multiplier" (Key Findings / Convergence / Actionable Takeaway #7). That ~18.3% figure was sourced `[reported]` from a secondary practitioner blog citing **Artificial Analysis AA-WER v1** and was never verified against the AA primary (see Sources of Uncertainty above). The later **capture-stack-2026** lens fetched the Artificial Analysis harness directly and found it had re-versioned: **AA-WER v2 reports Deepgram Nova-3 at 5.2%**, not ~18.3%. The ~18.3% / "3.5× gap" figure is therefore **superseded by supersession** (legitimate harness re-versioning, not a fabrication) — see `recorders-posture/consistency-check.md` (v2) and `recorders-posture/capture-stack-2026/synthesis.md` GQ1.
+
+**What survives:** the *structural* claim is unchanged and is the point this lens was making — independent harnesses report materially higher WER than vendor LibriSpeech-clean numbers, and benchmark performance does not predict field (AMI-range) performance. The Deepgram **5.26% vendor-published** figure is unchanged (a vendor claim, consistent across both lenses). Only the specific 18.3% third-party number and the "3.5× multiplier" gloss are retired. Readers should treat the Artificial Analysis ordering as *indicative* (single independent harness, ~8h audio, demonstrated v1→v2 instability) and validate any tooling pick on the practice's own representative audio. The current verified commercial-API WER ordering lives in capture-stack-2026 (AA-WER v2).
