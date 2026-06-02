@@ -18,7 +18,7 @@ All five domains are Wave 1, active, independent. No cascade dependencies.
 |---|---|---|---|---|---|
 | Tradecraft | ✅ Phase 1 complete | 4 / 4 | 4 | 0 | — |
 | The Practitioner's Craft | ✅ Phase 1 complete | 4 / 4 | 4 | 0 | — |
-| The Recorder's Posture | ✅ Phase 1 complete | 4 / 4 | 4 | 0 | — |
+| The Recorder's Posture | 🔄 Phase 1 partial (A-Capture lenses scaffolded) | 4 / 8 | 4 | 0 | v1 (4-lens) done; v2 pending |
 | The Knowledge Front | ✅ Phase 1 complete | 5 / 5 | 5 | 0 | — |
 | The Apprenticeship | ✅ Phase 1 complete | 4 / 4 | 4 | 0 | — |
 
@@ -112,10 +112,26 @@ Documents:
 Documents:
 - `recorders-posture/two-phase-bridge/2026-05-22-two-phase-extraction-and-intake.md` — Reason freely, then structure: PARSE (arXiv:2510.08623, EMNLP 2025 Industry Track — 64.7-point SWDE gain over constrained-decoding baseline; ~25%→~92–93% across three Claude models) as the primary anchor; MetaGPT (ICLR 2024 oral, arXiv:2308.00352 — 3.75 vs. 2.25 executability on SoftwareDev) as the typed-artifact-handoff anchor; Tam et al. "Let Me Speak Freely?" (EMNLP 2024 Industry Track, arXiv:2408.02442) as independent confirmation of the within-LLM-call mechanism; Sextant Discovery's Stage 5 six-sub-node post-session graph (`corpus_assembler → extraction_structure → extraction_consolidation → nfr_specialist → ambiguity_scan → human_review_gate`) mapped from PROGRAM.md; human-craft precedents (Lamott down-draft/up-draft/dental-draft, Zinsser drafting-vs-rewriting, Clark/Poynter post-interview type-up, SOAP post-visit charting, APA 24–48hr progress note); Counter-evidence: Schmidt & Hunter 1998 structured-interview validity ρ=.51 vs .38 unstructured, Sackett et al. 2022 updated ρ=.42, Sweller cognitive-load capacity-not-ordering argument, end-to-end vs. pipeline brittleness in 2024–2026 LLM literature, PARSE's own limitations (static-schema assumption, ARCHITECT compute cost). Synthesizes a five-step deliberate two-phase intake protocol for human consulting work (free conversation → capture → distillation → structuring → validation). Covers all 5 guiding questions.
 
+### Lens: What Is a Recording  *(A — Capture, scaffolded 2026-06-01)*
+**Phase 1 Research:** ⬜ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+- Scaffolded; research not yet begun. Definitional/ephemerality-thesis lens. See `recorders-posture/what-is-a-recording/README.md`.
+
+### Lens: Biometric Capture  *(A — Capture, scaffolded 2026-06-01)*
+**Phase 1 Research:** ⬜ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+- Scaffolded; research not yet begun. BIPA / voiceprints / written-release. See `recorders-posture/biometric-capture/README.md`.
+
+### Lens: Cross-Border & the AI Act  *(A — Capture, scaffolded 2026-06-01)*
+**Phase 1 Research:** ⬜ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+- Scaffolded; research not yet begun. GDPR / UK / Canada / Australia / EU AI Act. See `recorders-posture/cross-border-and-ai-act/README.md`.
+
+### Lens: The Capture Stack (2026)  *(A — Capture, scaffolded 2026-06-01)*
+**Phase 1 Research:** ⬜ | **Phase 2 Consistency:** ⬜ | **Phase 3 Reviews:** ⬜ | **Phase 4 Synthesis:** ⬜
+- Scaffolded; research not yet begun. Commercial + local capture stack. See `recorders-posture/capture-stack-2026/README.md`.
+
 ### Domain-Level
 | Phase | Status | Notes |
 |---|---|---|
-| Phase 1: Research | ✅ | All four lenses complete (Recording Law, Transcription & Tooling, The Notebook Tradition, The Two-Phase Bridge); 4 documents covering 20 guiding questions. Recorder's Posture Phase 1 complete. |
+| Phase 1: Research | 🔄 | Original 4 lenses complete (synthesis v1 shipped 2026-05-23). Four A — Capture lenses scaffolded 2026-06-01 (What Is a Recording, Biometric Capture, Cross-Border & the AI Act, The Capture Stack 2026); research pending. Domain synthesis re-rolls to v2 after the new lenses complete. |
 | Phase 2: Consistency check | ⬜ | Ready to run |
 | Phase 4: Domain synthesis | ⬜ | — |
 
